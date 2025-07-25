@@ -1,0 +1,145 @@
+2025-06-07 08:52:30 | INFO     | common.data_sources.binance_client:__init__:39 | Initialized Binance client (testnet: True)
+2025-06-07 08:52:30 | INFO     | common.data_sources.stock_client:__init__:29 | Initialized Stock client
+2025-06-07 08:52:30 | INFO     | common.database.clickhouse_client:__init__:44 | Initialized ClickHouse client config for localhost:9000
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:__init__:32 | Initialized HistoricalDownloader
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:60 | Downloading crypto data for 2 symbols, 1 intervals
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading BTC/USDT 1h data...
+2025-06-07 08:52:30 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for BTC/USDT (1h)
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for BTC/USDT 1h
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 50.0% (1/2)
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading ETH/USDT 1h data...
+2025-06-07 08:52:30 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for ETH/USDT (1h)
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for ETH/USDT 1h
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 100.0% (2/2)
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:101 | Crypto data download completed. Downloaded 2 datasets
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_stock_data:130 | Downloading stock data for 2 symbols in A股
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 000001 data...
+2025-06-07 08:52:30 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 000001 (A股)
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 000001
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 50.0% (1/2)
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 600519 data...
+2025-06-07 08:52:30 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 600519 (A股)
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 600519
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 100.0% (2/2)
+2025-06-07 08:52:30 | INFO     | common.data_downloader.historical_downloader:download_stock_data:165 | Stock data download completed. Downloaded 2 datasets
+2025-06-07 08:52:30 | INFO     | backtesting.backtest_engine:__init__:47 | Initialized BacktestEngine with $50,000.00 initial cash
+2025-06-07 08:52:30 | INFO     | backtesting.backtest_engine:add_strategy:60 | Added strategy: TestStrategy
+2025-06-07 08:52:30 | INFO     | backtesting.backtest_engine:add_data_from_dataframe:94 | Added DataFrame data for BTC/USDT_1h: 169 records
+2025-06-07 08:52:30 | INFO     | backtesting.backtest_engine:run:112 | Starting backtest...
+2025-06-07 08:52:30 | INFO     | backtesting.strategies.base_strategy:__init__:46 | Initialized TestStrategy strategy
+2025-06-07 08:52:30 | INFO     | backtesting.backtest_engine:run:156 | Backtest completed. Final value: $49,905.23, Total return: -0.19%
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_database:81 | Would create database quant_db
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:233 | Creating table crypto_klines
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:236 | Table crypto_klines created successfully
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:233 | Creating table stock_klines
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:236 | Table stock_klines created successfully
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:233 | Creating table factors
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:236 | Table factors created successfully
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:233 | Creating table trades
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:236 | Table trades created successfully
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:233 | Creating table positions
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:236 | Table positions created successfully
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:233 | Creating table portfolio
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:236 | Table portfolio created successfully
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:233 | Creating table realtime_quotes
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:create_tables:236 | Table realtime_quotes created successfully
+2025-06-07 08:54:31 | INFO     | common.database.clickhouse_client:initialize_database:387 | Database initialized successfully
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:60 | Downloading crypto data for 2 symbols, 1 intervals
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading BTC/USDT 1h data...
+2025-06-07 08:54:38 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for BTC/USDT (1h)
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for BTC/USDT 1h
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 50.0% (1/2)
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading ETH/USDT 1h data...
+2025-06-07 08:54:38 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for ETH/USDT (1h)
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for ETH/USDT 1h
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 100.0% (2/2)
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:101 | Crypto data download completed. Downloaded 2 datasets
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_stock_data:130 | Downloading stock data for 2 symbols in A股
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 000001 data...
+2025-06-07 08:54:38 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 000001 (A股)
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 000001
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 50.0% (1/2)
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 600519 data...
+2025-06-07 08:54:38 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 600519 (A股)
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 600519
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 100.0% (2/2)
+2025-06-07 08:54:38 | INFO     | common.data_downloader.historical_downloader:download_stock_data:165 | Stock data download completed. Downloaded 2 datasets
+2025-06-07 08:54:38 | INFO     | common.factors.technical_factors:__init__:18 | Initialized TechnicalFactors
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:60 | Downloading crypto data for 2 symbols, 1 intervals
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading BTC/USDT 1h data...
+2025-06-07 08:55:04 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for BTC/USDT (1h)
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for BTC/USDT 1h
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 50.0% (1/2)
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading ETH/USDT 1h data...
+2025-06-07 08:55:04 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for ETH/USDT (1h)
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for ETH/USDT 1h
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 100.0% (2/2)
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:101 | Crypto data download completed. Downloaded 2 datasets
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_stock_data:130 | Downloading stock data for 2 symbols in A股
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 000001 data...
+2025-06-07 08:55:04 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 000001 (A股)
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 000001
+2025-06-07 08:55:04 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 50.0% (1/2)
+2025-06-07 08:55:05 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 600519 data...
+2025-06-07 08:55:05 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 600519 (A股)
+2025-06-07 08:55:05 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 600519
+2025-06-07 08:55:05 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 100.0% (2/2)
+2025-06-07 08:55:05 | INFO     | common.data_downloader.historical_downloader:download_stock_data:165 | Stock data download completed. Downloaded 2 datasets
+2025-06-07 08:55:05 | INFO     | backtesting.backtest_engine:__init__:47 | Initialized BacktestEngine with $100,000.00 initial cash
+2025-06-07 08:55:05 | INFO     | backtesting.backtest_engine:add_strategy:60 | Added strategy: TestStrategy
+2025-06-07 08:55:05 | INFO     | backtesting.backtest_engine:add_data_from_dataframe:94 | Added DataFrame data for BTC/USDT_1h: 169 records
+2025-06-07 08:55:05 | INFO     | backtesting.backtest_engine:run:112 | Starting backtest...
+2025-06-07 08:55:05 | INFO     | backtesting.strategies.base_strategy:__init__:46 | Initialized TestStrategy strategy
+2025-06-07 08:55:05 | INFO     | backtesting.backtest_engine:run:156 | Backtest completed. Final value: $99,810.47, Total return: -0.19%
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:60 | Downloading crypto data for 2 symbols, 1 intervals
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading BTC/USDT 1h data...
+2025-06-07 08:55:20 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for BTC/USDT (1h)
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for BTC/USDT 1h
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 50.0% (1/2)
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading ETH/USDT 1h data...
+2025-06-07 08:55:20 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for ETH/USDT (1h)
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for ETH/USDT 1h
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 100.0% (2/2)
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:101 | Crypto data download completed. Downloaded 2 datasets
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_stock_data:130 | Downloading stock data for 2 symbols in A股
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 000001 data...
+2025-06-07 08:55:20 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 000001 (A股)
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 000001
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 50.0% (1/2)
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 600519 data...
+2025-06-07 08:55:20 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 600519 (A股)
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 600519
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 100.0% (2/2)
+2025-06-07 08:55:20 | INFO     | common.data_downloader.historical_downloader:download_stock_data:165 | Stock data download completed. Downloaded 2 datasets
+2025-06-07 08:55:20 | INFO     | backtesting.backtest_engine:__init__:47 | Initialized BacktestEngine with $100,000.00 initial cash
+2025-06-07 08:55:20 | INFO     | backtesting.backtest_engine:add_strategy:60 | Added strategy: TestStrategy
+2025-06-07 08:55:20 | INFO     | backtesting.backtest_engine:add_data_from_dataframe:94 | Added DataFrame data for BTC/USDT_1h: 169 records
+2025-06-07 08:55:20 | INFO     | backtesting.backtest_engine:run:112 | Starting backtest...
+2025-06-07 08:55:20 | INFO     | backtesting.strategies.base_strategy:__init__:46 | Initialized TestStrategy strategy
+2025-06-07 08:55:20 | INFO     | backtesting.backtest_engine:run:156 | Backtest completed. Final value: $99,810.47, Total return: -0.19%
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:60 | Downloading crypto data for 2 symbols, 1 intervals
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading BTC/USDT 1h data...
+2025-06-07 08:55:23 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for BTC/USDT (1h)
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for BTC/USDT 1h
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 50.0% (1/2)
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:69 | Downloading ETH/USDT 1h data...
+2025-06-07 08:55:23 | INFO     | common.data_sources.binance_client:get_klines:114 | Retrieved 169 klines for ETH/USDT (1h)
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:88 | Downloaded 169 records for ETH/USDT 1h
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:92 | Progress: 100.0% (2/2)
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_crypto_data:101 | Crypto data download completed. Downloaded 2 datasets
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_stock_data:130 | Downloading stock data for 2 symbols in A股
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 000001 data...
+2025-06-07 08:55:23 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 000001 (A股)
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 000001
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 50.0% (1/2)
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_stock_data:136 | Downloading 600519 data...
+2025-06-07 08:55:23 | INFO     | common.data_sources.stock_client:get_klines:129 | Retrieved 22 klines for 600519 (A股)
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_stock_data:153 | Downloaded 22 records for 600519
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_stock_data:156 | Progress: 100.0% (2/2)
+2025-06-07 08:55:23 | INFO     | common.data_downloader.historical_downloader:download_stock_data:165 | Stock data download completed. Downloaded 2 datasets
+2025-06-07 08:55:23 | INFO     | backtesting.backtest_engine:__init__:47 | Initialized BacktestEngine with $100,000.00 initial cash
+2025-06-07 08:55:23 | INFO     | backtesting.backtest_engine:add_strategy:60 | Added strategy: TestStrategy
+2025-06-07 08:55:23 | INFO     | backtesting.backtest_engine:add_data_from_dataframe:94 | Added DataFrame data for BTC/USDT_1h: 169 records
+2025-06-07 08:55:23 | INFO     | backtesting.backtest_engine:run:112 | Starting backtest...
+2025-06-07 08:55:23 | INFO     | backtesting.strategies.base_strategy:__init__:46 | Initialized TestStrategy strategy
+2025-06-07 08:55:23 | INFO     | backtesting.backtest_engine:run:156 | Backtest completed. Final value: $99,810.47, Total return: -0.19%
