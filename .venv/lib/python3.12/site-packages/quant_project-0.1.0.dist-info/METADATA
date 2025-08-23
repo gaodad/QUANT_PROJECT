@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: quant_project
+Version: 0.1.0
+Summary: Quant research scaffold: ClickHouse+MinIO data lake, Binance backfill with resume, ETL + CLI
+Author: you
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Financial and Insurance Industry
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Office/Business :: Financial :: Investment
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: clickhouse-connect>=0.7.10
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: typer[all]>=0.12.3
+Requires-Dist: pydantic>=2.7
+Requires-Dist: pydantic-settings>=2.3
+Requires-Dist: tenacity>=8.3
+Requires-Dist: tqdm>=4.66
+Requires-Dist: python-dateutil>=2.9
+Requires-Dist: rich>=13.7
+
+# QUANT_PROJECT (refreshed)
+ClickHouse+MinIO data lake；Binance dumps 做历史回补，REST 补最近；幂等+断点续跑；CLI 一把梭。
+
+## Quickstart
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e .
+cp .env.example .env
+bash scripts/bootstrap_clickhouse.sh
+# 小批量验证
+python -m quant_project.cli backfill-spot --symbols BTCUSDT,ETHUSDT --start 2015-01 --end 2025-08
+python -m quant_project.cli backfill-futures-um --symbols BTCUSDT,ETHUSDT --start 2019-09 --end 2025-08
+python -m quant_project.cli sync-spot-rest --symbols BTCUSDT,ETHUSDT --days 7
+python -m quant_project.cli sync-futures-um-rest --symbols BTCUSDT,ETHUSDT --days 7
