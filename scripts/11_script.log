@@ -1,0 +1,346 @@
+nohup: ignoring input
+Backfill SPOT [1..30] / 321
+download+ingest:   0%|          | 0/3840 [00:00<?, ?it/s]download+ingest:   0%|          | 13/3840 [00:00<00:30, 126.55it/s]download+ingest:   1%|          | 28/3840 [00:00<00:27, 136.53it/s]download+ingest:   1%|          | 28/3840 [00:20<00:27, 136.53it/s]download+ingest:   1%|          | 36/3840 [00:23<58:33,  1.08it/s] download+ingest:   1%|          | 37/3840 [00:28<1:14:10,  1.17s/it]download+ingest:   1%|          | 37/3840 [00:40<1:14:10,  1.17s/it]download+ingest:   1%|          | 39/3840 [00:41<1:58:32,  1.87s/it]download+ingest:   1%|          | 40/3840 [00:46<2:17:30,  2.17s/it]download+ingest:   1%|          | 40/3840 [01:00<2:17:30,  2.17s/it]download+ingest:   1%|          | 43/3840 [01:02<3:09:30,  2.99s/it]download+ingest:   1%|          | 44/3840 [01:08<3:35:17,  3.40s/it]download+ingest:   1%|          | 44/3840 [01:20<3:35:17,  3.40s/it]download+ingest:   1%|          | 46/3840 [01:20<4:12:56,  4.00s/it]download+ingest:   1%|          | 47/3840 [01:27<4:41:25,  4.45s/it]download+ingest:   1%|▏         | 49/3840 [01:39<5:13:14,  4.96s/it]download+ingest:   1%|▏         | 50/3840 [01:45<5:18:21,  5.04s/it]download+ingest:   1%|▏         | 50/3840 [02:00<5:18:21,  5.04s/it]download+ingest:   1%|▏         | 52/3840 [02:01<6:26:16,  6.12s/it]download+ingest:   1%|▏         | 53/3840 [02:09<6:51:32,  6.52s/it]download+ingest:   1%|▏         | 54/3840 [02:18<7:28:14,  7.10s/it]download+ingest:   1%|▏         | 55/3840 [02:28<8:10:11,  7.77s/it]download+ingest:   1%|▏         | 56/3840 [02:35<7:52:09,  7.49s/it]download+ingest:   1%|▏         | 57/3840 [02:42<7:48:44,  7.43s/it]download+ingest:   2%|▏         | 58/3840 [02:51<8:08:20,  7.75s/it]download+ingest:   2%|▏         | 59/3840 [02:59<8:08:24,  7.75s/it]download+ingest:   2%|▏         | 60/3840 [03:08<8:32:42,  8.14s/it]download+ingest:   2%|▏         | 61/3840 [03:15<8:11:04,  7.80s/it]download+ingest:   2%|▏         | 62/3840 [03:23<8:25:59,  8.04s/it]download+ingest:   2%|▏         | 63/3840 [03:31<8:11:54,  7.81s/it]download+ingest:   2%|▏         | 64/3840 [03:39<8:23:28,  8.00s/it]download+ingest:   2%|▏         | 65/3840 [03:46<7:57:20,  7.59s/it]download+ingest:   2%|▏         | 66/3840 [03:53<7:49:47,  7.47s/it]download+ingest:   2%|▏         | 67/3840 [04:02<8:17:52,  7.92s/it]download+ingest:   2%|▏         | 68/3840 [04:09<8:11:02,  7.81s/it]download+ingest:   2%|▏         | 69/3840 [04:19<8:53:05,  8.48s/it]download+ingest:   2%|▏         | 70/3840 [04:29<9:12:03,  8.79s/it]download+ingest:   2%|▏         | 71/3840 [04:37<9:04:05,  8.66s/it]download+ingest:   2%|▏         | 72/3840 [04:46<9:11:22,  8.78s/it]download+ingest:   2%|▏         | 73/3840 [04:54<8:43:09,  8.33s/it]download+ingest:   2%|▏         | 74/3840 [05:04<9:24:22,  8.99s/it]download+ingest:   2%|▏         | 75/3840 [05:13<9:16:07,  8.86s/it]download+ingest:   2%|▏         | 76/3840 [05:21<9:06:30,  8.71s/it]download+ingest:   2%|▏         | 77/3840 [05:30<9:12:21,  8.81s/it]download+ingest:   2%|▏         | 78/3840 [05:39<9:13:41,  8.83s/it]download+ingest:   2%|▏         | 79/3840 [05:50<9:51:17,  9.43s/it]download+ingest:   2%|▏         | 80/3840 [05:58<9:29:46,  9.09s/it]download+ingest:   2%|▏         | 81/3840 [06:11<10:34:00, 10.12s/it]download+ingest:   2%|▏         | 82/3840 [06:20<10:17:47,  9.86s/it]download+ingest:   2%|▏         | 83/3840 [06:31<10:32:09, 10.10s/it]download+ingest:   2%|▏         | 84/3840 [06:42<10:51:00, 10.40s/it]download+ingest:   2%|▏         | 85/3840 [06:52<10:55:33, 10.47s/it]download+ingest:   2%|▏         | 86/3840 [07:01<10:26:19, 10.01s/it]download+ingest:   2%|▏         | 87/3840 [07:12<10:33:41, 10.13s/it]download+ingest:   2%|▏         | 88/3840 [07:24<11:07:20, 10.67s/it]download+ingest:   2%|▏         | 89/3840 [07:34<10:57:41, 10.52s/it]download+ingest:   2%|▏         | 90/3840 [07:46<11:23:23, 10.93s/it]download+ingest:   2%|▏         | 91/3840 [07:55<10:43:48, 10.30s/it]download+ingest:   2%|▏         | 92/3840 [08:07<11:17:29, 10.85s/it]download+ingest:   2%|▏         | 93/3840 [08:16<10:48:00, 10.38s/it]download+ingest:   2%|▏         | 94/3840 [08:26<10:43:07, 10.30s/it]download+ingest:   2%|▏         | 95/3840 [08:38<11:15:02, 10.82s/it]download+ingest:   2%|▎         | 96/3840 [08:50<11:39:51, 11.22s/it]download+ingest:   3%|▎         | 97/3840 [09:02<11:45:18, 11.31s/it]download+ingest:   3%|▎         | 98/3840 [09:15<12:31:05, 12.04s/it]download+ingest:   3%|▎         | 99/3840 [09:27<12:24:21, 11.94s/it]download+ingest:   3%|▎         | 100/3840 [09:39<12:30:45, 12.04s/it]download+ingest:   3%|▎         | 101/3840 [09:50<11:59:08, 11.54s/it]download+ingest:   3%|▎         | 102/3840 [10:01<11:49:18, 11.39s/it]download+ingest:   3%|▎         | 103/3840 [10:13<12:10:01, 11.72s/it]download+ingest:   3%|▎         | 104/3840 [10:26<12:28:40, 12.02s/it]download+ingest:   3%|▎         | 105/3840 [10:38<12:29:29, 12.04s/it]download+ingest:   3%|▎         | 106/3840 [10:51<12:39:34, 12.21s/it]download+ingest:   3%|▎         | 107/3840 [11:02<12:22:07, 11.93s/it]download+ingest:   3%|▎         | 108/3840 [11:13<12:09:02, 11.72s/it]download+ingest:   3%|▎         | 109/3840 [11:26<12:23:35, 11.96s/it]download+ingest:   3%|▎         | 110/3840 [11:39<12:43:54, 12.29s/it]download+ingest:   3%|▎         | 111/3840 [11:52<12:58:31, 12.53s/it]download+ingest:   3%|▎         | 112/3840 [12:04<12:48:18, 12.37s/it]download+ingest:   3%|▎         | 113/3840 [12:16<12:45:57, 12.33s/it]download+ingest:   3%|▎         | 114/3840 [12:30<13:04:29, 12.63s/it]download+ingest:   3%|▎         | 115/3840 [12:45<13:54:25, 13.44s/it]download+ingest:   3%|▎         | 116/3840 [12:59<14:02:39, 13.58s/it]download+ingest:   3%|▎         | 117/3840 [13:13<14:07:03, 13.65s/it]download+ingest:   3%|▎         | 118/3840 [13:27<14:12:19, 13.74s/it]download+ingest:   3%|▎         | 119/3840 [13:38<13:35:30, 13.15s/it]download+ingest:   3%|▎         | 120/3840 [13:53<13:58:07, 13.52s/it]download+ingest:   3%|▎         | 120/3840 [14:03<7:15:50,  7.03s/it] 
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/gaoda/quant_project/src/quant_project/cli.py:99 in backfill_spot       │
+│                                                                              │
+│    96 ):                                                                     │
+│    97 │   syms = _normalize_symbols(symbols, symbols_arg)                    │
+│    98 │   sdt, edt = _resolve_range(start, end, start_arg, end_arg)          │
+│ ❱  99 │   asyncio.run(run_backfill(True, syms, sdt, edt))                    │
+│   100                                                                        │
+│   101                                                                        │
+│   102 @app.command(name="backfill-futures-um")                               │
+│                                                                              │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮ │
+│ │         edt = datetime.datetime(2025, 8, 1, 0, 0,                        │ │
+│ │               tzinfo=datetime.timezone.utc)                              │ │
+│ │         end = '2025-08'                                                  │ │
+│ │     end_arg = None                                                       │ │
+│ │         sdt = datetime.datetime(2015, 1, 1, 0, 0,                        │ │
+│ │               tzinfo=datetime.timezone.utc)                              │ │
+│ │       start = '2015-01'                                                  │ │
+│ │   start_arg = None                                                       │ │
+│ │     symbols = [                                                          │ │
+│ │               │                                                          │ │
+│ │               'BTCUSDT,ETHUSDT,XRPUSDT,BNBUSDT,SOLUSDT,USDCUSDT,DOGEUSD… │ │
+│ │               ]                                                          │ │
+│ │ symbols_arg = None                                                       │ │
+│ │        syms = [                                                          │ │
+│ │               │   'BTCUSDT',                                             │ │
+│ │               │   'ETHUSDT',                                             │ │
+│ │               │   'XRPUSDT',                                             │ │
+│ │               │   'BNBUSDT',                                             │ │
+│ │               │   'SOLUSDT',                                             │ │
+│ │               │   'USDCUSDT',                                            │ │
+│ │               │   'DOGEUSDT',                                            │ │
+│ │               │   'ADAUSDT',                                             │ │
+│ │               │   'TRXUSDT',                                             │ │
+│ │               │   'WBTCUSDT',                                            │ │
+│ │               │   ... +20                                                │ │
+│ │               ]                                                          │ │
+│ ╰──────────────────────────────────────────────────────────────────────────╯ │
+│                                                                              │
+│ /usr/lib/python3.12/asyncio/runners.py:194 in run                            │
+│                                                                              │
+│   191 │   │   │   "asyncio.run() cannot be called from a running event loop" │
+│   192 │                                                                      │
+│   193 │   with Runner(debug=debug, loop_factory=loop_factory) as runner:     │
+│ ❱ 194 │   │   return runner.run(main)                                        │
+│   195                                                                        │
+│   196                                                                        │
+│   197 def _cancel_all_tasks(loop):                                           │
+│                                                                              │
+│ ╭───────────────────────────── locals ─────────────────────────────╮         │
+│ │        debug = None                                              │         │
+│ │ loop_factory = None                                              │         │
+│ │         main = <coroutine object run_backfill at 0x724c2f2532e0> │         │
+│ │       runner = <asyncio.runners.Runner object at 0x724c2f02c290> │         │
+│ ╰──────────────────────────────────────────────────────────────────╯         │
+│                                                                              │
+│ /usr/lib/python3.12/asyncio/runners.py:118 in run                            │
+│                                                                              │
+│   115 │   │                                                                  │
+│   116 │   │   self._interrupt_count = 0                                      │
+│   117 │   │   try:                                                           │
+│ ❱ 118 │   │   │   return self._loop.run_until_complete(task)                 │
+│   119 │   │   except exceptions.CancelledError:                              │
+│   120 │   │   │   if self._interrupt_count > 0:                              │
+│   121 │   │   │   │   uncancel = getattr(task, "uncancel", None)             │
+│                                                                              │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮ │
+│ │        context = <_contextvars.Context object at 0x724c2f39c100>         │ │
+│ │           coro = <coroutine object run_backfill at 0x724c2f2532e0>       │ │
+│ │           self = <asyncio.runners.Runner object at 0x724c2f02c290>       │ │
+│ │ sigint_handler = functools.partial(<bound method Runner._on_sigint of    │ │
+│ │                  <asyncio.runners.Runner object at 0x724c2f02c290>>,     │ │
+│ │                  main_task=<Task finished name='Task-1'                  │ │
+│ │                  coro=<run_backfill() done, defined at                   │ │
+│ │                  /home/gaoda/quant_project/src/quant_project/etl/ingest… │ │
+│ │                  exception=ValueError('year 56971 is out of range')>)    │ │
+│ │           task = <Task finished name='Task-1' coro=<run_backfill() done, │ │
+│ │                  defined at                                              │ │
+│ │                  /home/gaoda/quant_project/src/quant_project/etl/ingest… │ │
+│ │                  exception=ValueError('year 56971 is out of range')>     │ │
+│ ╰──────────────────────────────────────────────────────────────────────────╯ │
+│                                                                              │
+│ /usr/lib/python3.12/asyncio/base_events.py:687 in run_until_complete         │
+│                                                                              │
+│    684 │   │   if not future.done():                                         │
+│    685 │   │   │   raise RuntimeError('Event loop stopped before Future comp │
+│    686 │   │                                                                 │
+│ ❱  687 │   │   return future.result()                                        │
+│    688 │                                                                     │
+│    689 │   def stop(self):                                                   │
+│    690 │   │   """Stop running the event loop.                               │
+│                                                                              │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮ │
+│ │   future = <Task finished name='Task-1' coro=<run_backfill() done,       │ │
+│ │            defined at                                                    │ │
+│ │            /home/gaoda/quant_project/src/quant_project/etl/ingest_binan… │ │
+│ │            exception=ValueError('year 56971 is out of range')>           │ │
+│ │ new_task = False                                                         │ │
+│ │     self = <_UnixSelectorEventLoop running=False closed=True             │ │
+│ │            debug=False>                                                  │ │
+│ ╰──────────────────────────────────────────────────────────────────────────╯ │
+│                                                                              │
+│ /home/gaoda/quant_project/src/quant_project/etl/ingest_binance_dump.py:109   │
+│ in run_backfill                                                              │
+│                                                                              │
+│   106 │   │   │   │   │   ch.wait_mutations()                                │
+│   107 │   │   │   │   │                                                      │
+│   108 │   │   │   │   │   for row in reader:                                 │
+│ ❱ 109 │   │   │   │   │   │   batch.extend(_rows_from_csv(symbol_store, [row │
+│   110 │   │   │   │   │   │   if len(batch) >= 100_000:                      │
+│   111 │   │   │   │   │   │   │   ch.insert_rows(                            │
+│   112 │   │   │   │   │   │   │   │   "market_data.fut_ohlcv_1m" if not spot │
+│                                                                              │
+│ ╭───────────────────────────────── locals ─────────────────────────────────╮ │
+│ │          batch = []                                                      │ │
+│ │             ch = <quant_project.db.CH object at 0x724c2f1bb890>          │ │
+│ │         client = <httpx.AsyncClient object at 0x724c30240620>            │ │
+│ │             cp = datetime.datetime(2025, 1, 1, 0, 0,                     │ │
+│ │                  tzinfo=datetime.timezone.utc)                           │ │
+│ │       csv_name = 'BTCUSDT-1m-2025-01.csv'                                │ │
+│ │           data = b'PK\x03\x04\x14\x00\x00\x00\x08\x00\xd1<GZ\xd3\xedG\x… │ │
+│ │            end = datetime.datetime(2025, 8, 1, 0, 0,                     │ │
+│ │                  tzinfo=datetime.timezone.utc)                           │ │
+│ │             fh = <zipfile.ZipExtFile [closed]>                           │ │
+│ │            job = DumpJob(                                                │ │
+│ │                  │                                                       │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   start=datetime.datetime(2025, 1, 1, 0, 0,           │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   end=datetime.datetime(2025, 2, 1, 0, 0,             │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   symbol_raw='BTCUSDT',                               │ │
+│ │                  │   channel='spot_klines_1m'                            │ │
+│ │                  )                                                       │ │
+│ │           jobs = [                                                       │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 1, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 2, 1, 0, 0,         │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 2, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 3, 1, 0, 0,         │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 3, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 4, 1, 0, 0,         │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 4, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 5, 1, 0, 0,         │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 5, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 6, 1, 0, 0,         │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 6, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 7, 1, 0, 0,         │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 7, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 8, 1, 0, 0,         │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 8, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 9, 1, 0, 0,         │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 9, 1, 0, 0,       │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 10, 1, 0, 0,        │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   DumpJob(                                            │ │
+│ │                  │   │                                                   │ │
+│ │                  url='https://data.binance.vision/data/spot/monthly/kli… │ │
+│ │                  │   │   start=datetime.datetime(2015, 10, 1, 0, 0,      │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   end=datetime.datetime(2015, 11, 1, 0, 0,        │ │
+│ │                  tzinfo=datetime.timezone.utc),                          │ │
+│ │                  │   │   symbol_raw='BTCUSDT',                           │ │
+│ │                  │   │   channel='spot_klines_1m'                        │ │
+│ │                  │   ),                                                  │ │
+│ │                  │   ... +3830                                           │ │
+│ │                  ]                                                       │ │
+│ │         reader = <_csv.reader object at 0x724c2ed73d80>                  │ │
+│ │            row = [                                                       │ │
+│ │                  │   '1735689600000000',                                 │ │
+│ │                  │   '93576.00000000',                                   │ │
+│ │                  │   '93610.93000000',                                   │ │
+│ │                  │   '93537.50000000',                                   │ │
+│ │                  │   '93610.93000000',                                   │ │
+│ │                  │   '8.21827000',                                       │ │
+│ │                  │   '1735689659999999',                                 │ │
+│ │                  │   '768978.75522470',                                  │ │
+│ │                  │   '2631',                                             │ │
+│ │                  │   '3.95157000',                                       │ │
+│ │                  │   ... +2                                              │ │
+│ │                  ]                                                       │ │
+│ │           spot = True                                                    │ │
+│ │          start = datetime.datetime(2015, 1, 1, 0, 0,                     │ │
+│ │                  tzinfo=datetime.timezone.utc)                           │ │
+│ │            sym = 'ICPUSDT'                                               │ │
+│ │   symbol_store = 'BTC-USDT'                                              │ │
+│ │        symbols = [                                                       │ │
+│ │                  │   'BTCUSDT',                                          │ │
+│ │                  │   'ETHUSDT',                                          │ │
+│ │                  │   'XRPUSDT',                                          │ │
+│ │                  │   'BNBUSDT',                                          │ │
+│ │                  │   'SOLUSDT',                                          │ │
+│ │                  │   'USDCUSDT',                                         │ │
+│ │                  │   'DOGEUSDT',                                         │ │
+│ │                  │   'ADAUSDT',                                          │ │
+│ │                  │   'TRXUSDT',                                          │ │
+│ │                  │   'WBTCUSDT',                                         │ │
+│ │                  │   ... +20                                             │ │
+│ │                  ]                                                       │ │
+│ │           text = <_io.TextIOWrapper name='BTCUSDT-1m-2025-01.csv'        │ │
+│ │                  encoding='utf-8'>                                       │ │
+│ │ total_inserted = 0                                                       │ │
+│ │             zf = <zipfile.ZipFile [closed]>                              │ │
+│ ╰──────────────────────────────────────────────────────────────────────────╯ │
+│                                                                              │
+│ /home/gaoda/quant_project/src/quant_project/etl/ingest_binance_dump.py:63 in │
+│ _rows_from_csv                                                               │
+│                                                                              │
+│    60 def _rows_from_csv(symbol_store: str, csv_iter: Iterable[list[str]]):  │
+│    61 │   for row in csv_iter:                                               │
+│    62 │   │   open_ts_ms = int(float(row[0]))                                │
+│ ❱  63 │   │   event_time = datetime.fromtimestamp(open_ts_ms / 1000, tz=time │
+│    64 │   │   open_, high_, low_, close_, vol = map(float, row[1:6])         │
+│    65 │   │   yield (event_time, symbol_store, open_, high_, low_, close_, v │
+│    66                                                                        │
+│                                                                              │
+│ ╭────────────────── locals ──────────────────╮                               │
+│ │     csv_iter = [                           │                               │
+│ │                │   [                       │                               │
+│ │                │   │   '1735689600000000', │                               │
+│ │                │   │   '93576.00000000',   │                               │
+│ │                │   │   '93610.93000000',   │                               │
+│ │                │   │   '93537.50000000',   │                               │
+│ │                │   │   '93610.93000000',   │                               │
+│ │                │   │   '8.21827000',       │                               │
+│ │                │   │   '1735689659999999', │                               │
+│ │                │   │   '768978.75522470',  │                               │
+│ │                │   │   '2631',             │                               │
+│ │                │   │   '3.95157000',       │                               │
+│ │                │   │   ... +2              │                               │
+│ │                │   ]                       │                               │
+│ │                ]                           │                               │
+│ │   open_ts_ms = 1735689600000000            │                               │
+│ │          row = [                           │                               │
+│ │                │   '1735689600000000',     │                               │
+│ │                │   '93576.00000000',       │                               │
+│ │                │   '93610.93000000',       │                               │
+│ │                │   '93537.50000000',       │                               │
+│ │                │   '93610.93000000',       │                               │
+│ │                │   '8.21827000',           │                               │
+│ │                │   '1735689659999999',     │                               │
+│ │                │   '768978.75522470',      │                               │
+│ │                │   '2631',                 │                               │
+│ │                │   '3.95157000',           │                               │
+│ │                │   ... +2                  │                               │
+│ │                ]                           │                               │
+│ │ symbol_store = 'BTC-USDT'                  │                               │
+│ ╰────────────────────────────────────────────╯                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ValueError: year 56971 is out of range
+Backfill SPOT [1..20] / 321
+Backfill SPOT [1..20] / 321
+Backfill SPOT [1..20] / 321
+Backfill SPOT [1..20] / 321
+Backfill SPOT [1..20] / 321
+Backfill SPOT [21..40] / 321
+Backfill SPOT [41..60] / 321
+Backfill SPOT [61..80] / 321
+Backfill SPOT [81..100] / 321
+Backfill SPOT [101..120] / 321
+Backfill SPOT [121..140] / 321
+Backfill SPOT [141..160] / 321
+Backfill SPOT [161..180] / 321
+Backfill SPOT [181..200] / 321
+Backfill SPOT [201..220] / 321
+Backfill SPOT [221..240] / 321
+Backfill SPOT [241..260] / 321
+Backfill SPOT [261..280] / 321
+Backfill SPOT [281..300] / 321
+Backfill SPOT [301..320] / 321
+Backfill SPOT [321..321] / 321
+SPOT backfill done.

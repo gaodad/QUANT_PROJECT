@@ -1,0 +1,175 @@
+Backfill SPOT by symbols_spot_final.txt | total=320, batch=25, pages=13 | range=2015-01..2025-08
+Page 1/13 | symbols=25
+Page 2/13 | symbols=25
+Backfill SPOT by symbols_spot_final.txt | total=320, batch=25, pages=13 | range=2015-01..2025-08
+Page 1/13 | symbols=25
+Backfill SPOT by symbols_spot_final.txt | total=320, batch=25, pages=13 | range=2015-01..2025-08
+Page 1/13 | symbols=25
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/gaoda/quant_project/src/quant_project/cli.py", line 12, in <module>
+    from .etl.ingest_binance_dump import run_backfill
+  File "/home/gaoda/quant_project/src/quant_project/etl/ingest_binance_dump.py", line 134
+    jobs: List[Job] = []
+IndentationError: unexpected indent
+Backfill SPOT by symbols_spot_final.txt | total=320, batch=25, pages=13 | range=2015-01..2025-08
+Page 1/13 | symbols=25
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/gaoda/quant_project/src/quant_project/cli.py", line 13, in <module>
+    from .etl.ingest_binance_rest import sync_rest
+  File "/home/gaoda/quant_project/src/quant_project/etl/ingest_binance_rest.py", line 68
+    total_syms = len(symbols)
+    ^
+IndentationError: expected an indented block after 'with' statement on line 67
+Backfill SPOT by symbols_spot_final.txt | total=320, batch=25, pages=13 | range=2015-01..2025-08
+Page 1/13 | symbols=25
+SPOT 25 syms 2015-01->2025-08:   0%|          | 0/25 [00:00<?, ?file/s]SPOT 25 syms 2015-01->2025-08:   4%|4         | 1/25 [00:01<00:43,  1.80s/file]SPOT 25 syms 2015-01->2025-08:   8%|8         | 2/25 [00:01<00:19,  1.20file/s]SPOT 25 syms 2015-01->2025-08:  24%|##4       | 6/25 [00:02<00:04,  4.01file/s]SPOT 25 syms 2015-01->2025-08:  32%|###2      | 8/25 [00:02<00:03,  5.43file/s]SPOT 25 syms 2015-01->2025-08:  52%|#####2    | 13/25 [00:02<00:01, 10.71file/s]SPOT 25 syms 2015-01->2025-08:  84%|########4 | 21/25 [00:02<00:00, 20.65file/s]SPOT 25 syms 2015-01->2025-08: 100%|##########| 25/25 [00:02<00:00,  9.22file/s]
+╭───────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────╮
+│ /home/gaoda/quant_project/src/quant_project/cli.py:99 in backfill_spot                                                                               │
+│                                                                                                                                                      │
+│    96 ):                                                                                                                                             │
+│    97 │   syms = _normalize_symbols(symbols, symbols_arg)                                                                                            │
+│    98 │   sdt, edt = _resolve_range(start, end, start_arg, end_arg)                                                                                  │
+│ ❱  99 │   asyncio.run(run_backfill(True, syms, sdt, edt))                                                                                            │
+│   100                                                                                                                                                │
+│   101                                                                                                                                                │
+│   102 @app.command(name="backfill-futures-um")                                                                                                       │
+│                                                                                                                                                      │
+│ ╭───────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────╮         │
+│ │         edt = datetime.datetime(2025, 8, 1, 0, 0, tzinfo=datetime.timezone.utc)                                                          │         │
+│ │         end = '2025-08'                                                                                                                  │         │
+│ │     end_arg = None                                                                                                                       │         │
+│ │         sdt = datetime.datetime(2015, 1, 1, 0, 0, tzinfo=datetime.timezone.utc)                                                          │         │
+│ │       start = '2015-01'                                                                                                                  │         │
+│ │   start_arg = None                                                                                                                       │         │
+│ │     symbols = ['ETHUSDT,BTCUSDT,SOLUSDT,XRPUSDT,DOGEUSDT,BNBUSDT,SUIUSDT,LINKUSDT,ADAUSDT,PEPEUS'+126]                                   │         │
+│ │ symbols_arg = None                                                                                                                       │         │
+│ │        syms = ['ETHUSDT', 'BTCUSDT', 'SOLUSDT', 'XRPUSDT', 'DOGEUSDT', 'BNBUSDT', 'SUIUSDT', 'LINKUSDT', 'ADAUSDT', 'PEPEUSDT', ... +15] │         │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯         │
+│                                                                                                                                                      │
+│ /usr/lib/python3.12/asyncio/runners.py:194 in run                                                                                                    │
+│                                                                                                                                                      │
+│   191 │   │   │   "asyncio.run() cannot be called from a running event loop")                                                                        │
+│   192 │                                                                                                                                              │
+│   193 │   with Runner(debug=debug, loop_factory=loop_factory) as runner:                                                                             │
+│ ❱ 194 │   │   return runner.run(main)                                                                                                                │
+│   195                                                                                                                                                │
+│   196                                                                                                                                                │
+│   197 def _cancel_all_tasks(loop):                                                                                                                   │
+│                                                                                                                                                      │
+│ ╭───────────────────────────── locals ─────────────────────────────╮                                                                                 │
+│ │        debug = None                                              │                                                                                 │
+│ │ loop_factory = None                                              │                                                                                 │
+│ │         main = <coroutine object run_backfill at 0x30c4f960>     │                                                                                 │
+│ │       runner = <asyncio.runners.Runner object at 0x7d39c35316a0> │                                                                                 │
+│ ╰──────────────────────────────────────────────────────────────────╯                                                                                 │
+│                                                                                                                                                      │
+│ /usr/lib/python3.12/asyncio/runners.py:118 in run                                                                                                    │
+│                                                                                                                                                      │
+│   115 │   │                                                                                                                                          │
+│   116 │   │   self._interrupt_count = 0                                                                                                              │
+│   117 │   │   try:                                                                                                                                   │
+│ ❱ 118 │   │   │   return self._loop.run_until_complete(task)                                                                                         │
+│   119 │   │   except exceptions.CancelledError:                                                                                                      │
+│   120 │   │   │   if self._interrupt_count > 0:                                                                                                      │
+│   121 │   │   │   │   uncancel = getattr(task, "uncancel", None)                                                                                     │
+│                                                                                                                                                      │
+│ ╭───────────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────────╮ │
+│ │        context = <_contextvars.Context object at 0x7d39c352fe00>                                                                                 │ │
+│ │           coro = <coroutine object run_backfill at 0x30c4f960>                                                                                   │ │
+│ │           self = <asyncio.runners.Runner object at 0x7d39c35316a0>                                                                               │ │
+│ │ sigint_handler = functools.partial(<bound method Runner._on_sigint of <asyncio.runners.Runner object at 0x7d39c35316a0>>, main_task=<Task        │ │
+│ │                  finished name='Task-1' coro=<run_backfill() done, defined at                                                                    │ │
+│ │                  /home/gaoda/quant_project/src/quant_project/etl/ingest_binance_dump.py:103> exception=TypeError('cannot unpack non-iterable     │ │
+│ │                  coroutine object')>)                                                                                                            │ │
+│ │           task = <Task finished name='Task-1' coro=<run_backfill() done, defined at                                                              │ │
+│ │                  /home/gaoda/quant_project/src/quant_project/etl/ingest_binance_dump.py:103> exception=TypeError('cannot unpack non-iterable     │ │
+│ │                  coroutine object')>                                                                                                             │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                                                      │
+│ /usr/lib/python3.12/asyncio/base_events.py:687 in run_until_complete                                                                                 │
+│                                                                                                                                                      │
+│    684 │   │   if not future.done():                                                                                                                 │
+│    685 │   │   │   raise RuntimeError('Event loop stopped before Future completed.')                                                                 │
+│    686 │   │                                                                                                                                         │
+│ ❱  687 │   │   return future.result()                                                                                                                │
+│    688 │                                                                                                                                             │
+│    689 │   def stop(self):                                                                                                                           │
+│    690 │   │   """Stop running the event loop.                                                                                                       │
+│                                                                                                                                                      │
+│ ╭───────────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────────╮ │
+│ │   future = <Task finished name='Task-1' coro=<run_backfill() done, defined at                                                                    │ │
+│ │            /home/gaoda/quant_project/src/quant_project/etl/ingest_binance_dump.py:103> exception=TypeError('cannot unpack non-iterable coroutine │ │
+│ │            object')>                                                                                                                             │ │
+│ │ new_task = False                                                                                                                                 │ │
+│ │     self = <_UnixSelectorEventLoop running=False closed=True debug=False>                                                                        │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/src/quant_project/etl/ingest_binance_dump.py:135 in run_backfill                                                           │
+│                                                                                                                                                      │
+│   132 │                                                                                                                                              │
+│   133 │   # 2) 构造真实存在的月份任务                                                                                                                │
+│   134 │   jobs: List[Job] = []                                                                                                                       │
+│ ❱ 135 │   for sym, months in listing:                                                                                                                │
+│   136 │   │   for y, m in months:                                                                                                                    │
+│   137 │   │   │   cur = datetime(y, m, 1, tzinfo=timezone.utc)                                                                                       │
+│   138 │   │   │   if not (start <= cur < end):                                                                                                       │
+│                                                                                                                                                      │
+│ ╭───────────────────────────────────────────────────────────────── locals ──────────────────────────────────────────────────────────────────╮        │
+│ │           ch = <quant_project.db.CH object at 0x7d39c3531730>                                                                             │        │
+│ │  client_list = <httpx.AsyncClient object at 0x7d39c49f97f0>                                                                               │        │
+│ │         coro = <coroutine object as_completed.<locals>._wait_for_one at 0x7d39c4545f20>                                                   │        │
+│ │      dl_conc = 10                                                                                                                         │        │
+│ │          end = datetime.datetime(2025, 8, 1, 0, 0, tzinfo=datetime.timezone.utc)                                                          │        │
+│ │ headers_list = {'accept': 'text/html,application/xml;q=0.9,*/*;q=0.1'}                                                                    │        │
+│ │         jobs = []                                                                                                                         │        │
+│ │       limits = Limits(max_connections=20, max_keepalive_connections=20, keepalive_expiry=5.0)                                             │        │
+│ │    list_conc = 30                                                                                                                         │        │
+│ │      listing = [                                                                                                                          │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3558340>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3558440>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3558240>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322040>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322140>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322240>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322340>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322440>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322540>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322640>,                                                  │        │
+│ │                │   ... +15                                                                                                                │        │
+│ │                ]                                                                                                                          │        │
+│ │         pbar = <tqdm.std.tqdm object at 0x7d39c4390b30>                                                                                   │        │
+│ │          sem = <asyncio.locks.Semaphore object at 0x7d39c38ee030 [unlocked, value:10]>                                                    │        │
+│ │         spot = True                                                                                                                       │        │
+│ │        start = datetime.datetime(2015, 1, 1, 0, 0, tzinfo=datetime.timezone.utc)                                                          │        │
+│ │      symbols = ['ETHUSDT', 'BTCUSDT', 'SOLUSDT', 'XRPUSDT', 'DOGEUSDT', 'BNBUSDT', 'SUIUSDT', 'LINKUSDT', 'ADAUSDT', 'PEPEUSDT', ... +15] │        │
+│ │        tasks = [                                                                                                                          │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3558340>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3558440>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3558240>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322040>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322140>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322240>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322340>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322440>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322540>,                                                  │        │
+│ │                │   <coroutine object run_backfill.<locals>._list_for at 0x7d39c3322640>,                                                  │        │
+│ │                │   ... +15                                                                                                                │        │
+│ │                ]                                                                                                                          │        │
+│ │     use_pbar = True                                                                                                                       │        │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯        │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: cannot unpack non-iterable coroutine object
+Backfill SPOT by symbols_spot_final.txt | total=320, batch=25, pages=13 | range=2015-01..2025-08
+Page 1/13 | symbols=25
+SPOT 25 syms 2015-01->2025-08:   0%|          | 0/25 [00:00<?, ?sym/s]SPOT 25 syms 2015-01->2025-08:   4%|4         | 1/25 [00:01<00:36,  1.52s/sym]SPOT 25 syms 2015-01->2025-08:  12%|#2        | 3/25 [00:01<00:09,  2.31sym/s]SPOT 25 syms 2015-01->2025-08:  20%|##        | 5/25 [00:01<00:05,  3.67sym/s]SPOT 25 syms 2015-01->2025-08:  36%|###6      | 9/25 [00:02<00:02,  7.25sym/s]SPOT 25 syms 2015-01->2025-08:  52%|#####2    | 13/25 [00:02<00:01, 11.44sym/s]SPOT 25 syms 2015-01->2025-08:  64%|######4   | 16/25 [00:02<00:00, 13.57sym/s]SPOT 25 syms 2015-01->2025-08: 100%|##########| 25/25 [00:02<00:00, 10.67sym/s]
+DL+ingest 1437 jobs:   0%|          | 0/1437 [00:00<?, ?job/s]DL+ingest 1437 jobs:   0%|          | 1/1437 [01:51<44:36:37, 111.84s/job]DL+ingest 1437 jobs:   0%|          | 2/1437 [05:59<76:24:33, 191.69s/job]DL+ingest 1437 jobs:   0%|          | 3/1437 [07:46<60:53:57, 152.89s/job]DL+ingest 1437 jobs:   0%|          | 5/1437 [11:29<51:29:50, 129.46s/job]DL+ingest 1437 jobs:   0%|          | 6/1437 [14:31<57:28:56, 144.61s/job]Backfill SPOT by symbols_spot_final.txt | total=320, batch=25, pages=13 | range=2015-01..2025-08
+Page 1/13 | symbols=25
+SPOT 25 syms 2015-01->2025-08:   0%|          | 0/25 [00:00<?, ?sym/s]SPOT 25 syms 2015-01->2025-08:   4%|4         | 1/25 [00:02<01:03,  2.65s/sym]SPOT 25 syms 2015-01->2025-08:  12%|#2        | 3/25 [00:02<00:16,  1.37sym/s]SPOT 25 syms 2015-01->2025-08:  24%|##4       | 6/25 [00:02<00:05,  3.26sym/s]SPOT 25 syms 2015-01->2025-08:  36%|###6      | 9/25 [00:03<00:03,  5.25sym/s]SPOT 25 syms 2015-01->2025-08:  60%|######    | 15/25 [00:03<00:01,  9.73sym/s]SPOT 25 syms 2015-01->2025-08:  80%|########  | 20/25 [00:03<00:00, 14.39sym/s]SPOT 25 syms 2015-01->2025-08:  96%|#########6| 24/25 [00:03<00:00, 14.64sym/s]SPOT 25 syms 2015-01->2025-08: 100%|##########| 25/25 [00:03<00:00,  6.77sym/s]
+DL+ingest 1437 jobs:   0%|          | 0/1437 [00:00<?, ?job/s]DL+ingest 1437 jobs:   0%|          | 1/1437 [04:18<103:03:03, 258.35s/job]DL+ingest 1437 jobs:   0%|          | 2/1437 [09:02<109:03:13, 273.58s/job]DL+ingest 1437 jobs:   0%|          | 3/1437 [10:44<77:42:26, 195.08s/job] Backfill SPOT by symbols_spot_final.txt | total=320, batch=25, pages=13 | range=2015-01..2025-08
+Page 1/13 | symbols=25
+SPOT 25 syms 2015-01->2025-08:   0%|          | 0/25 [00:00<?, ?sym/s]SPOT 25 syms 2015-01->2025-08:   4%|4         | 1/25 [00:01<00:33,  1.41s/sym]SPOT 25 syms 2015-01->2025-08:  12%|#2        | 3/25 [00:01<00:09,  2.36sym/s]SPOT 25 syms 2015-01->2025-08:  20%|##        | 5/25 [00:01<00:04,  4.29sym/s]SPOT 25 syms 2015-01->2025-08:  28%|##8       | 7/25 [00:01<00:02,  6.20sym/s]SPOT 25 syms 2015-01->2025-08:  52%|#####2    | 13/25 [00:01<00:00, 13.18sym/s]SPOT 25 syms 2015-01->2025-08:  76%|#######6  | 19/25 [00:02<00:00, 20.91sym/s]SPOT 25 syms 2015-01->2025-08: 100%|##########| 25/25 [00:02<00:00, 11.65sym/s]
+DL+ingest 1437 jobs:   0%|          | 0/1437 [00:00<?, ?job/s]DL+ingest 1437 jobs:   0%|          | 1/1437 [03:36<86:11:31, 216.08s/job]DL+ingest 1437 jobs:   0%|          | 2/1437 [05:08<57:08:47, 143.36s/job]DL+ingest 1437 jobs:   0%|          | 3/1437 [13:08<118:22:16, 297.17s/job]DL+ingest 1437 jobs:   0%|          | 5/1437 [22:02<111:22:10, 279.98s/job]DL+ingest 1437 jobs:   1%|          | 11/1437 [27:52<48:45:27, 123.09s/job]DL+ingest 1437 jobs:   1%|1         | 17/1437 [29:43<27:46:58, 70.44s/job] DL+ingest 1437 jobs:   2%|2         | 30/1437 [31:27<12:40:28, 32.43s/job]DL+ingest 1437 jobs:   2%|2         | 31/1437 [36:14<18:54:07, 48.40s/job]DL+ingest 1437 jobs:   2%|2         | 33/1437 [41:11<24:49:25, 63.65s/job]DL+ingest 1437 jobs:   2%|2         | 35/1437 [45:22<29:03:17, 74.61s/job]DL+ingest 1437 jobs:   3%|2         | 37/1437 [48:48<31:15:49, 80.39s/job]

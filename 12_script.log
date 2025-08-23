@@ -1,0 +1,193 @@
+Sync SPOT REST | total=320, batch=50, pages=7 | lookback=14d
+Page 1/7 | symbols=50
+Sync SPOT REST | total=320, batch=50, pages=7 | lookback=14d
+Page 1/7 | symbols=50
+Sync SPOT REST | total=320, batch=50, pages=7 | lookback=14d
+Page 1/7 | symbols=50
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/gaoda/quant_project/src/quant_project/cli.py", line 12, in <module>
+    from .etl.ingest_binance_dump import run_backfill
+  File "/home/gaoda/quant_project/src/quant_project/etl/ingest_binance_dump.py", line 134
+    jobs: List[Job] = []
+IndentationError: unexpected indent
+Sync SPOT REST | total=320, batch=50, pages=7 | lookback=14d
+Page 1/7 | symbols=50
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/gaoda/quant_project/src/quant_project/cli.py", line 13, in <module>
+    from .etl.ingest_binance_rest import sync_rest
+  File "/home/gaoda/quant_project/src/quant_project/etl/ingest_binance_rest.py", line 68
+    total_syms = len(symbols)
+    ^
+IndentationError: expected an indented block after 'with' statement on line 67
+Sync SPOT REST | total=320, batch=50, pages=7 | lookback=14d
+Page 1/7 | symbols=50
+[REST][1/50] ETHUSDT ...
+╭───────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────╮
+│ /home/gaoda/quant_project/src/quant_project/cli.py:131 in sync_spot_rest                                                                             │
+│                                                                                                                                                      │
+│   128 │   days: int = typer.Option(7, "--days", "-d", help="Lookback days to sync"),                                                                 │
+│   129 ):                                                                                                                                             │
+│   130 │   syms = _normalize_symbols(symbols, symbols_arg)                                                                                            │
+│ ❱ 131 │   sync_rest(True, syms, days)                                                                                                                │
+│   132                                                                                                                                                │
+│   133                                                                                                                                                │
+│   134 @app.command(name="sync-futures-um-rest")                                                                                                      │
+│                                                                                                                                                      │
+│ ╭───────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────╮         │
+│ │        days = 14                                                                                                                         │         │
+│ │     symbols = ['ETHUSDT,BTCUSDT,SOLUSDT,XRPUSDT,DOGEUSDT,BNBUSDT,SUIUSDT,LINKUSDT,ADAUSDT,PEPEUS'+342]                                   │         │
+│ │ symbols_arg = None                                                                                                                       │         │
+│ │        syms = ['ETHUSDT', 'BTCUSDT', 'SOLUSDT', 'XRPUSDT', 'DOGEUSDT', 'BNBUSDT', 'SUIUSDT', 'LINKUSDT', 'ADAUSDT', 'PEPEUSDT', ... +40] │         │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯         │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/src/quant_project/etl/ingest_binance_rest.py:82 in sync_rest                                                               │
+│                                                                                                                                                      │
+│   79 │   │   │   │   │   base, path, table = FUT_UM_BASE, "/fapi/v1/klines", "market_data.fut                                                        │
+│   80 │   │   │   │                                                                                                                                   │
+│   81 │   │   │   │   cp = get_checkpoint(ch, "binance", channel, store_sym) or start                                                                 │
+│ ❱ 82 │   │   │   │   ch.execute(                                                                                                                     │
+│   83 │   │   │   │   │   f"ALTER TABLE {table} DELETE WHERE SETTINGS allow_experimental_light                                                        │
+│   84 │   │   │   │   │   {"s": store_sym, "st": cp, "en": end},                                                                                      │
+│   85 │   │   │   │   )                                                                                                                               │
+│                                                                                                                                                      │
+│ ╭──────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────╮          │
+│ │       base = 'https://data-api.binance.vision'                                                                                          │          │
+│ │         ch = <quant_project.db.CH object at 0x7509aee27500>                                                                             │          │
+│ │    channel = 'spot_klines_1m'                                                                                                           │          │
+│ │     client = <httpx.Client object at 0x7509af0d6cf0>                                                                                    │          │
+│ │         cp = datetime.datetime(2025, 8, 1, 4, 1, 28, 763, tzinfo=datetime.timezone.utc)                                                 │          │
+│ │       days = 14                                                                                                                         │          │
+│ │        end = datetime.datetime(2025, 8, 15, 4, 1, 28, 763, tzinfo=datetime.timezone.utc)                                                │          │
+│ │        idx = 1                                                                                                                          │          │
+│ │       path = '/api/v3/klines'                                                                                                           │          │
+│ │       spot = True                                                                                                                       │          │
+│ │      start = datetime.datetime(2025, 8, 1, 4, 1, 28, 763, tzinfo=datetime.timezone.utc)                                                 │          │
+│ │  store_sym = 'ETH-USDT'                                                                                                                 │          │
+│ │        sym = 'ETHUSDT'                                                                                                                  │          │
+│ │    symbols = ['ETHUSDT', 'BTCUSDT', 'SOLUSDT', 'XRPUSDT', 'DOGEUSDT', 'BNBUSDT', 'SUIUSDT', 'LINKUSDT', 'ADAUSDT', 'PEPEUSDT', ... +40] │          │
+│ │      table = 'market_data.ohlcv_1m'                                                                                                     │          │
+│ │ total_syms = 50                                                                                                                         │          │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯          │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/src/quant_project/db.py:23 in execute                                                                                      │
+│                                                                                                                                                      │
+│   20 │   │   return self.client.query(sql, parameters=params or {})                                                                                  │
+│   21 │                                                                                                                                               │
+│   22 │   def execute(self, sql: str, params: dict | None = None):                                                                                    │
+│ ❱ 23 │   │   return self.client.command(sql, parameters=params or {})                                                                                │
+│   24 │                                                                                                                                               │
+│   25 │   def insert_rows(self, table: str, columns: list[str], rows: Iterable[tuple]):                                                               │
+│   26 │   │   self.client.insert(table=table, data=rows, column_names=columns)                                                                        │
+│                                                                                                                                                      │
+│ ╭──────────────────────────────────────────── locals ────────────────────────────────────────────╮                                                   │
+│ │ params = {                                                                                     │                                                   │
+│ │          │   's': 'ETH-USDT',                                                                  │                                                   │
+│ │          │   'st': datetime.datetime(2025, 8, 1, 4, 1, 28, 763, tzinfo=datetime.timezone.utc), │                                                   │
+│ │          │   'en': datetime.datetime(2025, 8, 15, 4, 1, 28, 763, tzinfo=datetime.timezone.utc) │                                                   │
+│ │          }                                                                                     │                                                   │
+│ │   self = <quant_project.db.CH object at 0x7509aee27500>                                        │                                                   │
+│ │    sql = 'ALTER TABLE market_data.ohlcv_1m DELETE WHERE SETTINGS allow_experimental_lightw'+98 │                                                   │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯                                                   │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/.venv/lib/python3.12/site-packages/clickhouse_connect/driver/httpclient.py:368 in command                                  │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/.venv/lib/python3.12/site-packages/clickhouse_connect/driver/httpclient.py:481 in _raw_request                             │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/.venv/lib/python3.12/site-packages/clickhouse_connect/driver/httpclient.py:402 in _error_handler                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+DatabaseError: HTTPDriver for http://localhost:8123 received ClickHouse error code 62
+ Code: 62. DB::Exception: Syntax error: failed at position 56 (allow_experimental_lightweight_delete): allow_experimental_lightweight_delete=1, 
+lightweight_delete=1 symbol='ETH-USDT' AND event_time >= '2025-08-01 06:01:28' AND event_time < '2025-08-15 06:01:28'. Expected one of: token sequence, 
+Dot, token, OR, AND, IS NOT DISTINCT FROM, IS NULL, IS NOT NULL, BETWEEN, NOT BETWEEN, LIKE, ILIKE, NOT LIKE, NOT ILIKE, REGEXP, IN, NOT IN, GLOBAL IN, 
+GLOBAL NOT IN, MOD, DIV, Comma, INTO OUTFILE, FORMAT, SETTINGS, ParallelWithClause, PARALLEL WITH, end of query. (SYNTAX_ERROR) (version 25.6.5.41 
+(official build))
+
+Sync SPOT REST | total=320, batch=50, pages=7 | lookback=14d
+Page 1/7 | symbols=50
+[REST][1/50] ETHUSDT ...
+╭───────────────────────────────────────────────────────── Traceback (most recent call last) ──────────────────────────────────────────────────────────╮
+│ /home/gaoda/quant_project/src/quant_project/cli.py:131 in sync_spot_rest                                                                             │
+│                                                                                                                                                      │
+│   128 │   days: int = typer.Option(7, "--days", "-d", help="Lookback days to sync"),                                                                 │
+│   129 ):                                                                                                                                             │
+│   130 │   syms = _normalize_symbols(symbols, symbols_arg)                                                                                            │
+│ ❱ 131 │   sync_rest(True, syms, days)                                                                                                                │
+│   132                                                                                                                                                │
+│   133                                                                                                                                                │
+│   134 @app.command(name="sync-futures-um-rest")                                                                                                      │
+│                                                                                                                                                      │
+│ ╭───────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────╮         │
+│ │        days = 14                                                                                                                         │         │
+│ │     symbols = ['ETHUSDT,BTCUSDT,SOLUSDT,XRPUSDT,DOGEUSDT,BNBUSDT,SUIUSDT,LINKUSDT,ADAUSDT,PEPEUS'+342]                                   │         │
+│ │ symbols_arg = None                                                                                                                       │         │
+│ │        syms = ['ETHUSDT', 'BTCUSDT', 'SOLUSDT', 'XRPUSDT', 'DOGEUSDT', 'BNBUSDT', 'SUIUSDT', 'LINKUSDT', 'ADAUSDT', 'PEPEUSDT', ... +40] │         │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯         │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/src/quant_project/etl/ingest_binance_rest.py:94 in sync_rest                                                               │
+│                                                                                                                                                      │
+│    91 │   │   │   │   │   f"symbol=%(s)s AND event_time >= %(st)s AND event_time < %(en)s "                                                          │
+│    92 │   │   │   │   │   f"SETTINGS allow_experimental_lightweight_delete=1, lightweight_dele                                                       │
+│    93 │   │   │   │   )                                                                                                                              │
+│ ❱  94 │   │   │   │   ch.execute(sql, {"s": store_sym, "st": cp, "en": end})                                                                         │
+│    95 │   │   │   else:                                                                                                                              │
+│    96 │   │   │   │   ch.execute(                                                                                                                    │
+│    97 │   │   │   │   │   f"ALTER TABLE {table} DELETE WHERE symbol=%(s)s AND event_time >= %(                                                       │
+│                                                                                                                                                      │
+│ ╭──────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────╮          │
+│ │       base = 'https://data-api.binance.vision'                                                                                          │          │
+│ │         ch = <quant_project.db.CH object at 0x7e0a9bda7fb0>                                                                             │          │
+│ │    channel = 'spot_klines_1m'                                                                                                           │          │
+│ │     client = <httpx.Client object at 0x7e0a9cdc37a0>                                                                                    │          │
+│ │         cp = datetime.datetime(2025, 8, 1, 4, 28, 59, 69234, tzinfo=datetime.timezone.utc)                                              │          │
+│ │       days = 14                                                                                                                         │          │
+│ │        end = datetime.datetime(2025, 8, 15, 4, 28, 59, 69234, tzinfo=datetime.timezone.utc)                                             │          │
+│ │    headers = {'Accept': 'application/json'}                                                                                             │          │
+│ │        idx = 1                                                                                                                          │          │
+│ │       path = '/api/v3/klines'                                                                                                           │          │
+│ │       show = True                                                                                                                       │          │
+│ │       spot = True                                                                                                                       │          │
+│ │        sql = 'ALTER TABLE market_data.ohlcv_1m DELETE WHERE symbol=%(s)s AND event_time >= %(s'+98                                      │          │
+│ │      start = datetime.datetime(2025, 8, 1, 4, 28, 59, 69234, tzinfo=datetime.timezone.utc)                                              │          │
+│ │  store_sym = 'ETH-USDT'                                                                                                                 │          │
+│ │        sym = 'ETHUSDT'                                                                                                                  │          │
+│ │    symbols = ['ETHUSDT', 'BTCUSDT', 'SOLUSDT', 'XRPUSDT', 'DOGEUSDT', 'BNBUSDT', 'SUIUSDT', 'LINKUSDT', 'ADAUSDT', 'PEPEUSDT', ... +40] │          │
+│ │      table = 'market_data.ohlcv_1m'                                                                                                     │          │
+│ │ total_syms = 50                                                                                                                         │          │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯          │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/src/quant_project/db.py:23 in execute                                                                                      │
+│                                                                                                                                                      │
+│   20 │   │   return self.client.query(sql, parameters=params or {})                                                                                  │
+│   21 │                                                                                                                                               │
+│   22 │   def execute(self, sql: str, params: dict | None = None):                                                                                    │
+│ ❱ 23 │   │   return self.client.command(sql, parameters=params or {})                                                                                │
+│   24 │                                                                                                                                               │
+│   25 │   def insert_rows(self, table: str, columns: list[str], rows: Iterable[tuple]):                                                               │
+│   26 │   │   self.client.insert(table=table, data=rows, column_names=columns)                                                                        │
+│                                                                                                                                                      │
+│ ╭───────────────────────────────────────────── locals ──────────────────────────────────────────────╮                                                │
+│ │ params = {                                                                                        │                                                │
+│ │          │   's': 'ETH-USDT',                                                                     │                                                │
+│ │          │   'st': datetime.datetime(2025, 8, 1, 4, 28, 59, 69234, tzinfo=datetime.timezone.utc), │                                                │
+│ │          │   'en': datetime.datetime(2025, 8, 15, 4, 28, 59, 69234, tzinfo=datetime.timezone.utc) │                                                │
+│ │          }                                                                                        │                                                │
+│ │   self = <quant_project.db.CH object at 0x7e0a9bda7fb0>                                           │                                                │
+│ │    sql = 'ALTER TABLE market_data.ohlcv_1m DELETE WHERE symbol=%(s)s AND event_time >= %(s'+98    │                                                │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────────╯                                                │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/.venv/lib/python3.12/site-packages/clickhouse_connect/driver/httpclient.py:368 in command                                  │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/.venv/lib/python3.12/site-packages/clickhouse_connect/driver/httpclient.py:481 in _raw_request                             │
+│                                                                                                                                                      │
+│ /home/gaoda/quant_project/.venv/lib/python3.12/site-packages/clickhouse_connect/driver/httpclient.py:402 in _error_handler                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+DatabaseError: HTTPDriver for http://localhost:8123 received ClickHouse error code 115
+ Code: 115. DB::Exception: Setting lightweight_delete is neither a builtin setting nor started with the prefix 'SQL_' registered for user-defined 
+settings: Maybe you meant ['lightweight_delete_mode','lightweight_deletes_sync']. (UNKNOWN_SETTING) (version 25.6.5.41 (official build))
+
+Sync SPOT REST | total=320, batch=50, pages=7 | lookback=14d
+Page 1/7 | symbols=50
